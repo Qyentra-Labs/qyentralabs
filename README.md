@@ -12,4 +12,4 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` from this d
 2. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 3. Once GitHub shows the published URL, update the canonical URL and `sitemap.xml` using the confirmed GitHub username. The project URL format is `https://<github-username>.github.io/qyentralabs/`.
 
-The GitHub username/repository URL and official logo have not been supplied. The current wordmark is text with a temporary CSS Q monogram. Add the exact Google Search Console HTML verification file to the repository root when supplied; preserve its filename and contents. No verification file has been fabricated.
+The GitHub username/repository URL has not been supplied. The supplied Q logo is in `assets/logo/qyentra-q.png`. The privacy page covers this website only; confirm any separate app privacy practices before publishing app-specific claims. Add the exact Google Search Console HTML verification file to the repository root when supplied; preserve its filename and contents. No verification file has been fabricated.
